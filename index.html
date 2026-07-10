@@ -1,0 +1,255 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- SEO최적화 -->
+    <!-- 파비콘 -->
+    <!-- 바로가기 -->
+    <!-- https://phosphoricons.com/?size=72&weight=thin -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:ital,wght@0,200..900;1,200..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+
+    <link rel="stylesheet" href="./asset/reset.min.css">
+    <link rel="stylesheet" href="./asset/bootstrap.css?v=5.3.8">
+    <link rel="stylesheet" href="./asset/swiper-bundle.css?v=8.4.4">
+    <link rel="stylesheet" href="./css/style.css">
+
+
+    <script src="./asset/bootstrap.bundle.js?v=5.3.8"></script>
+    <script src="./asset/swiper-bundle.js?v=8.4.4"></script>
+    <script src="./asset/jquery-3.7.1.js"></script>
+    <script src="./js/basic.js"></script>
+
+
+
+  </head>
+  <body>
+
+    <header id="header" class="bg-white border-bottom fixed-top px-md-5 pt-3 pb-md-3">
+        <div class="inner d-md-flex justify-content-between align-items-center">
+            <h1 class="logo py-3 py-md-0">
+                <a href="/" class="text-center d-block ">
+                    <img src="./asset/images/logo.jpg" alt="편강한의원"></a></h1>
+            <ul id="gnb" class="nav d-flex justify-content-center gap-3 gap-md-5 py-2 py-md-0">         
+                <li class="_btn"><a href="#review" class="nav-link">치료사례</a></li>
+                <li class="_btn"><a href="#bar_theory" class="nav-link">치료원리</a></li>
+                <li class="_btn"><a href="#qna" class="nav-link">자주 묻는 질문</a></li>
+                <li class="_btn"><a href="#inquiry_scroll" class="nav-link">상담하기</a></li>
+            </ul>
+        </div>
+    </header>
+    <aside id="aside" class="position-fixed d-flex flex-column gap-3 end-0 bottom-0 me-4 mb-4 ">   
+        <ul id="sns-ico">
+            <li>
+                <a href="javascript:void(0);" onclick="snsChannel('https://pf.kakao.com/_pLxaJq/chat');">
+                    <img src="https://mywwdoctor.com/images/layout/sns-ico-kakaotalk.png" alt="카카오톡">
+                </a>
+            </li>		
+        </ul>
+        <a href="#" id="gotop" class="d-block rounded-circle overflow-hidden">Go Top</a>
+    </aside>
+
+
+    <section id="main" >
+        <div id="content">
+
+            <div id="swiper" class="vh-100 bg-warning swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide d-flex align-items-center justify-content-center">
+                        <h2>슬라이드 1</h2>
+                    </div>
+                    <div class="swiper-slide d-flex align-items-center justify-content-center">
+                        <h2>슬라이드 2</h2>
+                    </div>
+                    <div class="swiper-slide d-flex align-items-center justify-content-center">
+                        <h2>슬라이드 3</h2>
+                    </div>
+                </div>    
+                <div class="swiper-pagination"></div>
+            </div>
+
+            <div id="review" class="py-5 overflow-hidden">
+                <div class="container py-5">
+                    <div id="swiper-multi" class="swiper overflow-visible">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide d-flex align-items-center justify-content-center bg-warning border"><h3>Slide 1</h3></div>
+                            <div class="swiper-slide d-flex align-items-center justify-content-center bg-warning border"><h3>Slide 2</h3></div>
+                            <div class="swiper-slide d-flex align-items-center justify-content-center bg-warning border"><h3>Slide 3</h3></div>
+                            <div class="swiper-slide d-flex align-items-center justify-content-center bg-warning border"><h3>Slide 4</h3></div>
+                            <div class="swiper-slide d-flex align-items-center justify-content-center bg-warning border"><h3>Slide 5</h3></div>
+                            <div class="swiper-slide d-flex align-items-center justify-content-center bg-warning border"><h3>Slide 6</h3></div>
+                            <div class="swiper-slide d-flex align-items-center justify-content-center bg-warning border"><h3>Slide 7</h3></div>
+                            <div class="swiper-slide d-flex align-items-center justify-content-center bg-warning border"><h3>Slide 8</h3></div>
+                            <div class="swiper-slide d-flex align-items-center justify-content-center bg-warning border"><h3>Slide 9</h3></div>
+                            <div class="swiper-slide d-flex align-items-center justify-content-center bg-warning border"><h3>Slide 10</h3></div>
+                        </div>
+                        
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+            </div>
+            <div id="bar_theory" class="vh-100  bg-warning">치료사례</div>
+            <div id="qna" class="vh-100 bg-light d-flex align-items-center">
+                <div class="accordion container" id="accordionExample">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Accordion Item #1
+                        </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                        </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Accordion Item #2
+                        </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>This is the second item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                        </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Accordion Item #3
+                        </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>This is the third item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="inquiry_scroll" class="vh-100  bg-warning">
+                <div class="container my-5">
+    <div class="form-container mx-auto p-4 p-md-5">
+        <h2 class="text-center mb-4 fw-bold text-dark">간편 상담 문의</h2>
+        <p class="text-center text-muted small mb-4">증상이나 궁금하신 점을 남겨주시면 친절히 안내해 드리겠습니다.</p>
+        
+        <form action="#" method="POST" class="needs-validation" novalidate>
+            
+            <!-- 이름 -->
+            <div class="mb-3">
+                <label for="userName" class="form-label fw-semibold">성함</label>
+                <input type="text" class="form-control" id="userName" name="userName" placeholder="홍길동" required>
+                <div class="invalid-feedback">성함을 입력해주세요.</div>
+            </div>
+
+            <!-- 연락처 -->
+            <div class="mb-3">
+                <label for="userPhone" class="form-label fw-semibold">연락처</label>
+                <input type="tel" class="form-control" id="userPhone" name="userPhone" placeholder="010-1234-5678" required>
+                <div class="invalid-feedback">연락처를 입력해주세요.</div>
+            </div>
+
+            <!-- 관심 진료 분야 (선택) -->
+            <div class="mb-3">
+                <label for="consultType" class="form-label fw-semibold">진료 희망 분야</label>
+                <select class="form-select" id="consultType" name="consultType" required>
+                    <option value="" selected disabled hidden>선택해주세요</option>
+                    <option value="통증/척추/관절">통증 / 척추 / 관절</option>
+                    <option value="교통사고 후유증">교통사고 후유증</option>
+                    <option value="다이어트/비만">다이어트 한약 / 비만</option>
+                    <option value="만성피로/보약">만성 피로 / 보약 클리닉</option>
+                    <option value="여성질환/갱년기">여성 질환 / 갱년기</option>
+                    <option value="기타">기타 상담</option>
+                </select>
+                <div class="invalid-feedback">진료 분야를 선택해주세요.</div>
+            </div>
+
+            <!-- 상담 내용 -->
+            <div class="mb-4">
+                <label for="consultContent" class="form-label fw-semibold">상담 및 증상 내용</label>
+                <textarea class="form-control" id="consultContent" name="consultContent" rows="5" placeholder="불편하신 증상이나 상담 원하시는 내용을 자유롭게 적어주세요." required></textarea>
+                <div class="invalid-feedback">상담 내용을 입력해주세요.</div>
+            </div>
+
+            <!-- 개인정보 동의 -->
+            <div class="card bg-light mb-4">
+                <div class="card-body p-3" style="font-size: 0.85rem; max-height: 100px; overflow-y: auto;">
+                    <strong>[개인정보 수집 및 이용 동의]</strong><br>
+                    1. 수집 목적: 한의원 상담 예약 및 안내 연락<br>
+                    2. 수집 항목: 성함, 연락처, 상담 내용<br>
+                    3. 보유 기간: 상담 종료 후 1년 또는 요청 시 즉시 파기
+                </div>
+                <div class="card-footer bg-light border-top-0 pt-0">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="privacyAgree" required>
+                        <label class="form-check-label small fw-medium" for="privacyAgree">
+                            개인정보 수집 및 이용에 동의합니다. (필수)
+                        </label>
+                        <div class="invalid-feedback">동의란에 체크해주셔야 상담 신청이 가능합니다.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 제출 버튼 -->
+            <div class="d-grid">
+                <button type="submit" class="btn btn-submit btn-lg fw-bold">상담 신청하기</button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="footer" class="bg-dark text-light pt-4">
+        <div class="fnbWrap border-bottom border-light pb-4">
+            <div class="inner container">              
+                <ul id="fnb" class="d-flex flex-wrap gap-md-3 gap-1 justify-content-center justify-content-md-start">
+                    <li><a href="#" data-ajaxpop="/popup/policy" class="text-light">이용약관</a></li>
+                    <li><a href="#" data-ajaxpop="/popup/antiemail" class="text-light">이메일무단수집거부</a></li>
+                    <li><a href="#" data-ajaxpop="/popup/private" class="text-light">개인정보처리방침</a></li>
+                    <li><a href="#" data-ajaxpop="/popup/benefit" class="text-light">비급여 수가안내</a></li>
+                    
+                    <li class="d-block d-md-none col-12 text-center"><a href=""  class="text-light">대표 홈페이지</a></li>
+                </ul>
+            </div>
+        </div>
+	    <div class="ftWrap container d-md-flex justify-content-between align-items-center py-5">        
+            <h2 class="flogo d-none d-md-block"><img src="./asset/images/logo.jpg" alt="편강한의원"></h2>		
+            <div class="text-center text-md-start">
+                <address>
+                    <span>
+                    서울 서초구 서운로1길 21(서초동. 편강한의원)<hr class="m-0 border-0">           
+                    사업자 : 서효석<hr class="m-0 border-0">
+                    사업자 번호 : 214-96-04326            <br>
+                    TEL : 02-518-7777<hr class="m-0 border-0">
+                    FAX : 02-581-1570
+                    </span> 
+                </address> 
+                <span class="copyright">COPYRIGHT(C) 2022 편강한의원. CO.LTD ALL RIGHT RESERVED.</span>
+            </div>
+            <a href="" class="text-white bg-warning px-3 py-2 d-none d-md-block" >대표 홈페이지</a>                     
+        </div>
+    </footer>
+
+  </body>
+</html>

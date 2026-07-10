@@ -1,0 +1,73 @@
+:root{
+    --quickw : 80px;
+}
+body{
+
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+h1, h2, h3, h4, h5, h6, ul, li, p{
+    margin: 0;
+    padding: 0;   
+    font-size: 100%;
+}
+
+#gotop {
+    width: var(--quickw); 
+    aspect-ratio: 1 / 1;
+    background: url(https://mywwdoctor.com/images/layout/aside-top-btn.png) no-repeat center center;
+    text-indent: -999em;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.12);
+}
+
+body ul#sns-ico > li > a > img[alt="카카오톡"]{
+    width: var(--quickw);
+}
+
+@media (max-width:767px) {
+    #gnb {
+            border-top: 1px solid gray;
+     }
+     #fnb{
+        font-size: 13px;
+     }
+}
+
+/* 기본 메뉴 스타일 (원하는 색상으로 변경 가능) */
+#gnb .nav-link {
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Scrollspy로 인해 활성화되었을 때 강조할 스타일 */
+#gnb .nav-link.active {
+    color: #ffc107 !important;
+    /* 부트스트랩 warning(노란색) 예시 */
+    font-weight: 700;
+    border-bottom: 2px solid #ffc107;
+    /* 하단 바 효과 (선택사항) */
+}
+
+
+.form-container {
+    max-width: 600px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-submit {
+    background-color: #4a5c4e;
+    /* 한의원 느낌의 차분한 초록/선비색 톤 */
+    color: white;
+}
+
+.btn-submit:hover {
+    background-color: #38463b;
+    color: white;
+}
+
+
